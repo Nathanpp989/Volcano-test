@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "volcano-sdk": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1"
+  },
+  "type": "module"
+}
